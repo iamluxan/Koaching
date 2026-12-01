@@ -84,3 +84,5 @@ Pour toute demande de coaching, de collaboration ou d'information, vous pouvez u
 Mentions légales disponibles sur le site.
 
 ---
+
+By Touchet Laurent
